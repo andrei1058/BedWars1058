@@ -3,8 +3,6 @@
 
 As from November 1st 2021 BedWars1058 by Andrei Dascălu becomes open source under GNU GPL 3.0 license. If you are a developer I would really appreciate if you'd come with pull requests instead of making hundreds of forks. Let's make updates available for everyone!
 
-[![Discord](https://discordapp.com/api/guilds/201345265821679617/widget.png?style=shield)](https://discord.gg/XdJfN2X)
-
 [![Crowdin](https://support.crowdin.com/assets/badges/localization-at-white-rounded-bordered@1x.svg)](https://crowdin.com/project/bedwars1058)
 
 # Description
@@ -138,4 +136,6 @@ If you are not a programmer you can help answering people in the [Issues](https:
 - [SLF4J](http://www.slf4j.org/)
 
 # Contact
-[![Discord Server](https://discordapp.com/api/guilds/201345265821679617/widget.png?style=banner3)](https://discord.gg/XdJfN2X)
+The Discord server has been closed.
+
+For support or bug reports, please open a ticket in [GitHub Issues](https://github.com/andrei1058/BedWars1058/issues) or email [andrew.dascalu@gmail.com](mailto:andrew.dascalu@gmail.com).
