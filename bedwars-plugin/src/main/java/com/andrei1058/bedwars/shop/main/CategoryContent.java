@@ -480,6 +480,14 @@ public class CategoryContent implements ICategoryContent {
         return identifier;
     }
 
+    public byte getWeight() {
+        return weight;
+    }
+
+    public ShopCategory getFather() {
+        return father;
+    }
+
     public List<IContentTier> getContentTiers() {
         return contentTiers;
     }
