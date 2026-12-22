@@ -85,7 +85,14 @@ public class ShopCache {
      */
     public void managePermanentsAndDowngradables(Arena arena) {
         BedWars.debug("Restore permanents on death for: " + player);
+        // items that are not permanent are lost on death,
+        // so only the permanent ones keep their weight in the category
+        categoryWeight.clear();
         for (CachedItem ci : cachedItems){
+            CategoryContent cc = ci.getCc();
+            if (cc.isPermanent() && cc.getWeight() > getCategoryWeight(cc.getFather())) {
+                setCategoryWeight(cc.getFather(), cc.getWeight());
+            }
             ci.manageDeath(arena);
         }
     }
